@@ -33,3 +33,5 @@ for count in range(2, 7):
     if count == 3:
         df["cluster"] = labels
 plt.scatter(*PCA(2).fit_transform(z).T, c=df.cluster)
+df.to_csv(out / "results.csv", index=False)
+plt.savefig(out / "chart.png", bbox_inches="tight")
