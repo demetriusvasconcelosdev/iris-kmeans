@@ -1,5 +1,5 @@
-import numpy as np
 import pandas as pd
+
 from .domain import validate
 
 
@@ -16,8 +16,8 @@ def analyze(df, *, out, plt):
     features = pd.get_dummies(features).astype(float)
     z = StandardScaler().fit_transform(features.fillna(features.median()))
     from sklearn.cluster import KMeans
-    from sklearn.metrics import silhouette_score
     from sklearn.decomposition import PCA
+    from sklearn.metrics import silhouette_score
 
     for count in range(2, 7):
         labels = KMeans(n_clusters=count, random_state=42, n_init=10).fit_predict(z)
