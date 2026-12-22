@@ -23,3 +23,15 @@ The CLI supplies input data, chart rendering and the output directory. The analy
 ## Verification
 
 Run `python -m unittest discover -s tests` and `python analyze.py` from the repository root.
+
+<!-- fluxo -->
+## Análise com dados de demonstração
+
+O K-means agrupa as flores pelas medidas padronizadas. A projeção em dois componentes principais permite comparar os grupos representados por cores.
+
+Execute `python analyze.py` sem argumentos para usar a amostra incluída ou gerada pelo projeto. A execução produz `output/chart.png` e grava o resumo em `output/summary.csv`.
+
+**1. Agrupamentos das flores Iris**
+
+![Agrupamentos das flores Iris](docs/fluxo/1.png)
+<!-- /fluxo -->
